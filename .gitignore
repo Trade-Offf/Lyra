@@ -1,0 +1,33 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Storage (uploaded audio & exports – keep structure, ignore contents)
+backend/storage/audio/*
+backend/storage/exports/*
+!backend/storage/audio/.gitkeep
+!backend/storage/exports/.gitkeep
+
+# Logs
+.logs/
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+
+# macOS
+.DS_Store
+
+# Editor
+.cursor/
+.vscode/
